@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	github.com/bluesky-social/indigo v0.0.0-20261204211442-b198a45c3726
-	github.com/cloudwego/eino v0.9.23
+	github.com/cloudwego/eino v0.9.24
 	github.com/cloudwego/eino-ext/components/model/openai v0.1.13
 	github.com/jackc/pgx/v5 v5.13.0
 	github.com/joho/godotenv v1.5.1
